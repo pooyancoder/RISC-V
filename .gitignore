@@ -1,0 +1,43 @@
+# ==========================================
+# Vivado generated & build directories
+# ==========================================
+vivado/*/*.cache/
+vivado/*/*.hw/
+vivado/*/*.ip_user_files/
+vivado/*/*.runs/
+vivado/*/*.sim/
+vivado/*/*.gen/
+vivado/*/.Xil/
+.Xil/
+
+# ==========================================
+# Vivado logs, journals & temporary files
+# ==========================================
+*.jou
+*.log
+*.str
+*.dmp
+*.backup.jou
+*.backup.log
+
+# ==========================================
+# Simulation waveforms & synthesized binaries
+# ==========================================
+*.wdb
+*.pb
+*.vcd
+*.dcp
+*.bit
+*.bin
+*.ltx
+
+# ==========================================
+# OS & Editor temporary files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
+*~
